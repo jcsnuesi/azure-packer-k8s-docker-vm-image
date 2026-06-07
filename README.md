@@ -1,3 +1,4 @@
+<<<<<<< HEAD
 # Azure Packer Image for Kubernetes and Docker
 
 This project contains a Packer template, `Kubernetes_DOCKER.json`, that builds a custom Azure managed image based on Ubuntu Server 18.04 LTS. The image is provisioned with Docker and Kubernetes tools, then a local post-processing step uses Azure CLI to create a virtual machine from the generated image.
@@ -213,3 +214,6 @@ Para eliminar la imagen generada, reemplaza el nombre de la imagen por el valor 
 ```powershell
 az image delete --resource-group packer-demo --name <nombre-de-imagen-generada>
 ```
+=======
+# azure-packer-k8s-docker-vm-image
+>>>>>>> d91b8ecd98773f5312b481c505a9eae112febb79
