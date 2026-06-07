@@ -1,4 +1,4 @@
-<<<<<<< HEAD
+
 
 # Azure Packer Image for Kubernetes and Docker
 
