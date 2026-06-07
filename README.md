@@ -1,4 +1,5 @@
 <<<<<<< HEAD
+
 # Azure Packer Image for Kubernetes and Docker
 
 This project contains a Packer template, `Kubernetes_DOCKER.json`, that builds a custom Azure managed image based on Ubuntu Server 18.04 LTS. The image is provisioned with Docker and Kubernetes tools, then a local post-processing step uses Azure CLI to create a virtual machine from the generated image.
@@ -26,8 +27,7 @@ The template uses the `azure-arm` Packer builder to:
 | File                     | Description                                                      |
 | ------------------------ | ---------------------------------------------------------------- |
 | `Kubernetes_DOCKER.json` | Main Packer template for Azure image creation and VM deployment. |
-| `README.md`              | English documentation.                                           |
-| `README.es.md`           | Spanish documentation.                                           |
+| `README.md`              | English and Spanish documentation.                               |
 
 ## Requirements
 
@@ -135,8 +135,7 @@ La plantilla usa el builder `azure-arm` de Packer para:
 | Archivo                  | Descripcion                                                                    |
 | ------------------------ | ------------------------------------------------------------------------------ |
 | `Kubernetes_DOCKER.json` | Plantilla principal de Packer para crear la imagen en Azure y desplegar la VM. |
-| `README.md`              | Documentacion en ingles.                                                       |
-| `README.es.md`           | Documentacion en espanol.                                                      |
+| `README.md`              | Documentacion en ingles y espanol.                                             |
 
 ## Requisitos
 
@@ -214,6 +213,9 @@ Para eliminar la imagen generada, reemplaza el nombre de la imagen por el valor 
 ```powershell
 az image delete --resource-group packer-demo --name <nombre-de-imagen-generada>
 ```
+
 =======
+
 # azure-packer-k8s-docker-vm-image
->>>>>>> d91b8ecd98773f5312b481c505a9eae112febb79
+
+> > > > > > > d91b8ecd98773f5312b481c505a9eae112febb79
