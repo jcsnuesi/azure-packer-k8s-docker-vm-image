@@ -1,0 +1,1 @@
+# azure-packer-k8s-docker-vm-image
